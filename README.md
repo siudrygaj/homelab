@@ -15,16 +15,21 @@ A self-hosted homelab built on Proxmox VE, documenting hands-on learning in Linu
 ### Cowrie SSH Honeypot:
 A medium-interaction SSH honeypot that's deployed on an isolated VM. It's job is to capture and analyze real-world attack traffic from the public internet.
 
-- **Live dashboard:** https://honeypot.jakobsiudryga.dev
+- 🔴 **Live Dashboard:** [honeypot.jakobsiudryga.dev](https://honeypot.jakobsiudryga.dev)
 - **Stack:** Cowrie · Docker · Flask · SQLite · Gunicorn · Cloudflare Tunnel
-- **Data collected:** 8,000+ login attempts · 285+ unique source IPs · 12+ countries
+- **Data collected:** 46,000+ login attempts · 300+ unique source IPs · 15+ countries
+- **Repo:** [cowrie-honeypot](https://github.com/siudrygaj/cowrie-honeypot)
+
+---
 
 ### 🔒 Trusted-Core Services:
 An isolated VM running internal self-hosted services, access restricted only through Tailscale - never exposed on public internet.
 
-- [x] 🟢Vaultwarden - self-hosted password manager · *(active)*
-- [x] 🟢Uptime Kuma - infrastructure monitoring · *(4 active monitors)*
-- [ ] 🟡Portainer - Docker management UI · *(coming soon)*
+| Service | Purpose | Status |
+|---|---|---|
+| Vaultwarden | Self-hosted password manager | 🟢 Active |
+| Uptime Kuma | Infrastructure monitoring | 🟢 Active (4 monitors) |
+| Portainer | Docker management UI | 🟡 Coming soon |
 
 ---
 
@@ -32,7 +37,7 @@ An isolated VM running internal self-hosted services, access restricted only thr
 
 | Component | Details |
 | ----------|---------|
-| Hypervisor | Proxmox VE |
+| Hypervisor | Proxmox VE 9.2.5 |
 | Networking | SDN zones, VM-level firewall, default-deny policy |
 | VM Isolation | Verified packet loss between cowrie and trusted-core VM |
 | Private Access | Private Tailscale mesh network |
@@ -48,7 +53,7 @@ An isolated VM running internal self-hosted services, access restricted only thr
 - **Zero Trust Networking** - Cloudflare Tunnel, no exposed origin IP
 - **VM Isolation** - Cowrie cannot reach trusted-core (Verified)
 - **Least Privilege** - Services run as non-root users
-- **Production Web Server Gateway Interface** - Gunicorn replaces Flask dev server, no /console code executions
+- **Production Web Server Gateway Interface** - Gunicorn replaces Flask dev server, no `/console` code executions
 
 ---
 
@@ -66,11 +71,12 @@ An isolated VM running internal self-hosted services, access restricted only thr
 
 ## 📚 Goals:
 
-Creating practical and demonstrable skills in:
+Building practical and demonstrable skills in:
+
 - Network segmentation and firewall architecture
 - Threat detection and log analysis
 - Self-hosted service deployment and hardening services implemented
-- Cyber risk documentation
+- Cyber risk documentation and MITRE ATT&CK mapping
 
 ---
 
