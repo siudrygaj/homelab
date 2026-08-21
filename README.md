@@ -17,7 +17,7 @@ A medium-interaction SSH honeypot that's deployed on an isolated VM. It's job is
 
 - 🔴 **Live Dashboard:** [honeypot.jakobsiudryga.dev](https://honeypot.jakobsiudryga.dev)
 - **Stack:** Cowrie · Docker · Flask · SQLite · Gunicorn · Cloudflare Tunnel
-- **Data collected:** 46,000+ login attempts · 300+ unique source IPs · 15+ countries
+- **Data collected:** 46,000+ login attempts · 800+ unique source IPs · 15+ countries
 - **Repo:** [cowrie-honeypot](https://github.com/siudrygaj/cowrie-honeypot)
 
 ---
