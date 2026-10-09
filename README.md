@@ -10,7 +10,7 @@ A self-hosted homelab built on Proxmox VE, documenting hands-on learning in Linu
 ---
 
 
-## 🍯 Active Projects:
+## 🍯 FINISHED Projects:
 
 ### Cowrie SSH Honeypot:
 A medium-interaction SSH honeypot that's deployed on an isolated VM. It's job is to capture and analyze real-world attack traffic from the public internet.
